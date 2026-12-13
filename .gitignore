@@ -1,0 +1,10 @@
+/.env
+/.venv
+/uploads
+/rag_knowledge
+/memory
+/__pycache__
+/Book
+*.zip
+*.log
+/voice_*.ogg
